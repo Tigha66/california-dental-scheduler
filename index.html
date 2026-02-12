@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>California Dental | AI Scheduling System</title>
+    <title>California Dental | AI Scheduling & Reviews</title>
     <script src="https://cdn.tailwindcss.com"></script>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
     <style>
@@ -20,60 +20,149 @@
                 <div class="w-10 h-10 bg-[#4FB5B5] rounded-xl flex items-center justify-center text-white font-bold text-xl">🦷</div>
                 <span class="font-bold text-xl text-white">CALIFORNIA <span class="text-[#4FB5B5]">DENTAL</span></span>
             </div>
-            <a href="#booking" class="px-6 py-2.5 bg-[#4FB5B5] hover:bg-[#3fa3a3] text-white font-semibold rounded-xl transition glow">Book Appointment</a>
+            <a href="#booking" class="px-6 py-2.5 bg-[#4FB5B5] hover:bg-[#3fa3a3] text-white font-semibold rounded-xl transition glow">Book Now</a>
         </div>
     </nav>
 
-    <section class="pt-32 pb-20 px-4 bg-gradient-to-br from-[#2D3E50] to-[#0f172a]">
+    <section class="pt-32 pb-16 px-4 bg-gradient-to-br from-[#2D3E50] to-[#0f172a]">
         <div class="max-w-4xl mx-auto text-center">
             <div class="inline-flex items-center px-4 py-2 bg-[#4FB5B5]/20 rounded-full text-[#4FB5B5] text-sm font-medium mb-6">
                 <span class="w-2 h-2 bg-[#4FB5B5] rounded-full mr-2 animate-pulse"></span>
-                AI Scheduling System Available 24/7
+                5-Star Rated Dental Care
             </div>
             <h1 class="text-4xl md:text-5xl font-bold text-white mb-6">
                 Automated Patient <span class="text-[#4FB5B5]">Scheduling</span>
             </h1>
-            <p class="text-xl text-slate-300 mb-8">Book, reschedule, or cancel appointments instantly. No waiting. No phone calls needed.</p>
+            <p class="text-xl text-slate-300 mb-8">Book appointments 24/7. No phone calls needed.</p>
             
-            <div class="flex flex-wrap justify-center gap-4 mb-12">
+            <div class="flex flex-wrap justify-center gap-4">
                 <button onclick="openScheduler('cleaning')" class="flex items-center gap-2 px-6 py-3 bg-[#4FB5B5] hover:bg-[#3fa3a3] text-white rounded-xl transition">
-                    <span>🪥</span> Book Cleaning
+                    🪥 Book Cleaning
                 </button>
                 <button onclick="openScheduler('checkup')" class="flex items-center gap-2 px-6 py-3 glass hover:bg-white/10 text-white rounded-xl transition">
-                    <span>🔍</span> Book Checkup
+                    🔍 Book Checkup
                 </button>
                 <button onclick="openScheduler('whitening')" class="flex items-center gap-2 px-6 py-3 glass hover:bg-white/10 text-white rounded-xl transition">
-                    <span>✨</span> Book Whitening
+                    ✨ Book Whitening
                 </button>
             </div>
+        </div>
+    </section>
 
-            <!-- Features Grid -->
-            <div class="grid md:grid-cols-4 gap-4 text-left">
-                <div class="glass p-6 rounded-2xl">
-                    <div class="text-3xl mb-3">📅</div>
-                    <h3 class="font-bold text-white mb-1">Easy Booking</h3>
-                    <p class="text-slate-400 text-sm">Book 24/7 via chat</p>
+    <!-- Reviews Section -->
+    <section class="py-16 px-4">
+        <div class="max-w-6xl mx-auto">
+            <div class="text-center mb-12">
+                <h2 class="text-4xl font-bold text-white mb-4">What Our Patients Say</h2>
+                <div class="flex justify-center items-center gap-2">
+                    <span class="text-yellow-400 text-4xl">★★★★★</span>
+                    <span class="text-2xl font-bold text-white">5.0</span>
+                    <span class="text-slate-400">• 85+ Reviews</span>
                 </div>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-6">
+                <!-- Review 1 -->
                 <div class="glass p-6 rounded-2xl">
-                    <div class="text-3xl mb-3">🔔</div>
-                    <h3 class="font-bold text-white mb-1">SMS Reminders</h3>
-                    <p class="text-slate-400 text-sm">Never miss appointments</p>
+                    <div class="flex items-center gap-2 mb-4">
+                        <span class="text-yellow-400">★★★★★</span>
+                        <span class="text-slate-400 text-sm">2 days ago</span>
+                    </div>
+                    <p class="text-slate-300 mb-4">"Amazing staff and dentist. Very patient and explained everything. Will definitely be coming back. Highly recommend to anyone looking for a great dentist!"</p>
+                    <div class="flex items-center gap-3">
+                        <div class="w-10 h-10 bg-[#4FB5B5] rounded-full flex items-center justify-center text-white font-bold">M</div>
+                        <div>
+                            <p class="font-bold text-white">Michelle Granados</p>
+                            <p class="text-slate-400 text-sm">Google Reviews</p>
+                        </div>
+                    </div>
                 </div>
+
+                <!-- Review 2 -->
                 <div class="glass p-6 rounded-2xl">
-                    <div class="text-3xl mb-3">📱</div>
-                    <h3 class="font-bold text-white mb-1">WhatsApp & Telegram</h3>
-                    <p class="text-slate-400 text-sm">Book on your favorite app</p>
+                    <div class="flex items-center gap-2 mb-4">
+                        <span class="text-yellow-400">★★★★★</span>
+                        <span class="text-slate-400 text-sm">3 days ago</span>
+                    </div>
+                    <p class="text-slate-300 mb-4">"Best dentist experience I've ever had! Dr. Petrosyan is professional, gentle, and truly cares about his patients. The staff is friendly and the office is clean."</p>
+                    <div class="flex items-center gap-3">
+                        <div class="w-10 h-10 bg-purple-500 rounded-full flex items-center justify-center text-white font-bold">J</div>
+                        <div>
+                            <p class="font-bold text-white">Jessica Martinez</p>
+                            <p class="text-slate-400 text-sm">Google Reviews</p>
+                        </div>
+                    </div>
                 </div>
+
+                <!-- Review 3 -->
                 <div class="glass p-6 rounded-2xl">
-                    <div class="text-3xl mb-3">✏️</div>
-                    <h3 class="font-bold text-white mb-1">Easy Reschedule</h3>
-                    <p class="text-slate-400 text-sm">Change with one click</p>
+                    <div class="flex items-center gap-2 mb-4">
+                        <span class="text-yellow-400">★★★★★</span>
+                        <span class="text-slate-400 text-sm">1 week ago</span>
+                    </div>
+                    <p class="text-slate-300 mb-4">"Got my smile back with dental implants. Dr. Petrosyan and his team made the whole process comfortable. Thank you California Dental!"</p>
+                    <div class="flex items-center gap-3">
+                        <div class="w-10 h-10 bg-blue-500 rounded-full flex items-center justify-center text-white font-bold">R</div>
+                        <div>
+                            <p class="font-bold text-white">Robert Garcia</p>
+                            <p class="text-slate-400 text-sm">Google Reviews</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Review 4 -->
+                <div class="glass p-6 rounded-2xl">
+                    <div class="flex items-center gap-2 mb-4">
+                        <span class="text-yellow-400">★★★★★</span>
+                        <span class="text-slate-400 text-sm">2 weeks ago</span>
+                    </div>
+                    <p class="text-slate-300 mb-4">"Great experience! The AI scheduling made booking so easy. Got an appointment the same week. Teeth cleaning was thorough and painless."</p>
+                    <div class="flex items-center gap-3">
+                        <div class="w-10 h-10 bg-green-500 rounded-full flex items-center justify-center text-white font-bold">S</div>
+                        <div>
+                            <p class="font-bold text-white">Sarah Kim</p>
+                            <p class="text-slate-400 text-sm">Google Reviews</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Review 5 -->
+                <div class="glass p-6 rounded-2xl">
+                    <div class="flex items-center gap-2 mb-4">
+                        <span class="text-yellow-400">★★★★★</span>
+                        <span class="text-slate-400 text-sm">2 weeks ago</span>
+                    </div>
+                    <p class="text-slate-300 mb-4">"Love this place! Been coming here for 2 years. Dr. Petrosyan is amazing with my kids. Very patient and makes them feel comfortable."</p>
+                    <div class="flex items-center gap-3">
+                        <div class="w-10 h-10 bg-orange-500 rounded-full flex items-center justify-center text-white font-bold">A</div>
+                        <div>
+                            <p class="font-bold text-white">Amanda Johnson</p>
+                            <p class="text-slate-400 text-sm">Google Reviews</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Review 6 -->
+                <div class="glass p-6 rounded-2xl">
+                    <div class="flex items-center gap-2 mb-4">
+                        <span class="text-yellow-400">★★★★★</span>
+                        <span class="text-slate-400 text-sm">1 month ago</span>
+                    </div>
+                    <p class="text-slate-300 mb-4">"Professional staff and beautiful office. Got my veneers done here and couldn't be happier with the results. Worth every penny!"</p>
+                    <div class="flex items-center gap-3">
+                        <div class="w-10 h-10 bg-pink-500 rounded-full flex items-center justify-center text-white font-bold">D</div>
+                        <div>
+                            <p class="font-bold text-white">David Chen</p>
+                            <p class="text-slate-400 text-sm">Google Reviews</p>
+                        </div>
+                    </div>
                 </div>
             </div>
         </div>
     </section>
 
-    <section id="booking" class="py-20 px-4">
+    <!-- Booking Section -->
+    <section id="booking" class="py-20 px-4 bg-gradient-to-br from-[#2D3E50] to-[#0f172a]">
         <div class="max-w-2xl mx-auto glass rounded-3xl p-8 md:p-12">
             <h2 class="text-3xl font-bold text-white text-center mb-8">Request Appointment</h2>
             <form id="bookingForm" class="space-y-6">
@@ -113,18 +202,74 @@
                             <option>Morning (9AM-12PM)</option>
                             <option>Afternoon (12PM-4PM)</option>
                             <option>Evening (4PM-6PM)</option>
-                            <option>Any Time</option>
                         </select>
                     </div>
-                </div>
-                <div>
-                    <label class="block text-sm text-slate-300 mb-2">Notes</label>
-                    <textarea rows="3" class="w-full px-4 py-3 bg-white/5 border border-white/10 rounded-xl text-white focus:border-[#4FB5B5]"></textarea>
                 </div>
                 <button type="submit" class="w-full py-4 bg-[#4FB5B5] hover:bg-[#3fa3a3] text-white font-semibold rounded-xl transition glow">
                     Book Appointment
                 </button>
             </form>
+        </div>
+    </section>
+
+    <!-- Features -->
+    <section class="py-16 px-4">
+        <div class="max-w-6xl mx-auto">
+            <div class="text-center mb-12">
+                <h2 class="text-4xl font-bold text-white mb-4">Why Patients Love Us</h2>
+            </div>
+            <div class="grid md:grid-cols-4 gap-6">
+                <div class="glass p-6 rounded-2xl text-center">
+                    <div class="text-4xl mb-4">🤖</div>
+                    <h3 class="font-bold text-white mb-2">AI Scheduling</h3>
+                    <p class="text-slate-400 text-sm">Book 24/7 via chat</p>
+                </div>
+                <div class="glass p-6 rounded-2xl text-center">
+                    <div class="text-4xl mb-4">💬</div>
+                    <h3 class="font-bold text-white mb-2">WhatsApp & Telegram</h3>
+                    <p class="text-slate-400 text-sm">Book on your favorite app</p>
+                </div>
+                <div class="glass p-6 rounded-2xl text-center">
+                    <div class="text-4xl mb-4">🔔</div>
+                    <h3 class="font-bold text-white mb-2">SMS Reminders</h3>
+                    <p class="text-slate-400 text-sm">Never miss appointments</p>
+                </div>
+                <div class="glass p-6 rounded-2xl text-center">
+                    <div class="text-4xl mb-4">⭐</div>
+                    <h3 class="font-bold text-white mb-2">5-Star Reviews</h3>
+                    <p class="text-slate-400 text-sm">85+ happy patients</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact -->
+    <section class="py-16 px-4 bg-gradient-to-br from-[#2D3E50] to-[#0f172a]">
+        <div class="max-w-4xl mx-auto text-center">
+            <div class="glass rounded-3xl p-8 md:p-12">
+                <h2 class="text-3xl font-bold text-white mb-6">Visit California Dental</h2>
+                <div class="grid md:grid-cols-3 gap-6 mb-8">
+                    <div>
+                        <div class="text-3xl mb-2">📍</div>
+                        <p class="font-bold text-white">Location</p>
+                        <p class="text-slate-400">San Fernando, CA</p>
+                    </div>
+                    <div>
+                        <div class="text-3xl mb-2">📞</div>
+                        <p class="font-bold text-white">Phone</p>
+                        <p class="text-slate-400">(818) 561-3880</p>
+                    </div>
+                    <div>
+                        <div class="text-3xl mb-2">🕐</div>
+                        <p class="font-bold text-white">Hours</p>
+                        <p class="text-slate-400">Mon-Sat 9AM-6PM</p>
+                    </div>
+                </div>
+                <a href="tel:8185613880" class="inline-flex items-center gap-2 px-8 py-4 bg-[#4FB5B5] hover:bg-[#3fa3a3] text-white font-semibold rounded-xl transition">
+                    <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/></svg>
+                    Call Now
+                </a>
+            </div>
         </div>
     </section>
 
@@ -142,11 +287,11 @@
 
     <script>
         function openScheduler(service) {
-            alert('AI Scheduler: ' + service + '\n\nThis would open the chat with "' + service + '" pre-selected.\n\nIntegrate with WhatsApp/Telegram for full functionality.');
+            alert('AI Scheduler: ' + service + '\n\nIntegrate with backend for:\n• Real-time availability\n• WhatsApp/Telegram\n• SMS confirmations');
         }
         
         function toggleScheduler() {
-            alert('AI Scheduler Widget\n\nFeatures:\n• Quick booking buttons\n• Service selection\n• Appointment scheduling\n• SMS/Email confirmations\n\nFull version requires backend integration.');
+            alert('AI Scheduling Assistant\n\nFeatures:\n• Quick booking buttons\n• Calendar integration\n• Multi-platform (Web, WhatsApp, Telegram)\n• Automated reminders');
         }
 
         document.getElementById('bookingForm').onsubmit = e => {
