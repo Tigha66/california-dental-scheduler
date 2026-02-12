@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>California Dental | AI Scheduling System</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        * { font-family: 'Inter', sans-serif; }
+        body { background: #0f172a; color: #f1f5f9; }
+        .glass { background: rgba(255,255,255,0.03); backdrop-filter: blur(12px); border: 1px solid rgba(255,255,255,0.1); }
+        .glow { box-shadow: 0 0 40px rgba(79,181,181,0.3); }
+    </style>
+</head>
+<body class="min-h-screen">
+    <nav class="fixed top-0 left-0 right-0 z-50 bg-[#0f172a]/90 backdrop-blur-md border-b border-white/10 py-4">
+        <div class="max-w-7xl mx-auto px-4 flex justify-between items-center">
+            <div class="flex items-center space-x-3">
+                <div class="w-10 h-10 bg-[#4FB5B5] rounded-xl flex items-center justify-center text-white font-bold text-xl">🦷</div>
+                <span class="font-bold text-xl text-white">CALIFORNIA <span class="text-[#4FB5B5]">DENTAL</span></span>
+            </div>
+            <a href="#booking" class="px-6 py-2.5 bg-[#4FB5B5] hover:bg-[#3fa3a3] text-white font-semibold rounded-xl transition glow">Book Appointment</a>
+        </div>
+    </nav>
+
+    <section class="pt-32 pb-20 px-4 bg-gradient-to-br from-[#2D3E50] to-[#0f172a]">
+        <div class="max-w-4xl mx-auto text-center">
+            <div class="inline-flex items-center px-4 py-2 bg-[#4FB5B5]/20 rounded-full text-[#4FB5B5] text-sm font-medium mb-6">
+                <span class="w-2 h-2 bg-[#4FB5B5] rounded-full mr-2 animate-pulse"></span>
+                AI Scheduling System Available 24/7
+            </div>
+            <h1 class="text-4xl md:text-5xl font-bold text-white mb-6">
+                Automated Patient <span class="text-[#4FB5B5]">Scheduling</span>
+            </h1>
+            <p class="text-xl text-slate-300 mb-8">Book, reschedule, or cancel appointments instantly. No waiting. No phone calls needed.</p>
+            
+            <div class="flex flex-wrap justify-center gap-4 mb-12">
+                <button onclick="openScheduler('cleaning')" class="flex items-center gap-2 px-6 py-3 bg-[#4FB5B5] hover:bg-[#3fa3a3] text-white rounded-xl transition">
+                    <span>🪥</span> Book Cleaning
+                </button>
+                <button onclick="openScheduler('checkup')" class="flex items-center gap-2 px-6 py-3 glass hover:bg-white/10 text-white rounded-xl transition">
+                    <span>🔍</span> Book Checkup
+                </button>
+                <button onclick="openScheduler('whitening')" class="flex items-center gap-2 px-6 py-3 glass hover:bg-white/10 text-white rounded-xl transition">
+                    <span>✨</span> Book Whitening
+                </button>
+            </div>
+
+            <!-- Features Grid -->
+            <div class="grid md:grid-cols-4 gap-4 text-left">
+                <div class="glass p-6 rounded-2xl">
+                    <div class="text-3xl mb-3">📅</div>
+                    <h3 class="font-bold text-white mb-1">Easy Booking</h3>
+                    <p class="text-slate-400 text-sm">Book 24/7 via chat</p>
+                </div>
+                <div class="glass p-6 rounded-2xl">
+                    <div class="text-3xl mb-3">🔔</div>
+                    <h3 class="font-bold text-white mb-1">SMS Reminders</h3>
+                    <p class="text-slate-400 text-sm">Never miss appointments</p>
+                </div>
+                <div class="glass p-6 rounded-2xl">
+                    <div class="text-3xl mb-3">📱</div>
+                    <h3 class="font-bold text-white mb-1">WhatsApp & Telegram</h3>
+                    <p class="text-slate-400 text-sm">Book on your favorite app</p>
+                </div>
+                <div class="glass p-6 rounded-2xl">
+                    <div class="text-3xl mb-3">✏️</div>
+                    <h3 class="font-bold text-white mb-1">Easy Reschedule</h3>
+                    <p class="text-slate-400 text-sm">Change with one click</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="booking" class="py-20 px-4">
+        <div class="max-w-2xl mx-auto glass rounded-3xl p-8 md:p-12">
+            <h2 class="text-3xl font-bold text-white text-center mb-8">Request Appointment</h2>
+            <form id="bookingForm" class="space-y-6">
+                <div class="grid md:grid-cols-2 gap-6">
+                    <div>
+                        <label class="block text-sm text-slate-300 mb-2">Full Name *</label>
+                        <input type="text" required class="w-full px-4 py-3 bg-white/5 border border-white/10 rounded-xl text-white focus:border-[#4FB5B5]">
+                    </div>
+                    <div>
+                        <label class="block text-sm text-slate-300 mb-2">Phone *</label>
+                        <input type="tel" required class="w-full px-4 py-3 bg-white/5 border border-white/10 rounded-xl text-white focus:border-[#4FB5B5]">
+                    </div>
+                </div>
+                <div>
+                    <label class="block text-sm text-slate-300 mb-2">Email *</label>
+                    <input type="email" required class="w-full px-4 py-3 bg-white/5 border border-white/10 rounded-xl text-white focus:border-[#4FB5B5]">
+                </div>
+                <div>
+                    <label class="block text-sm text-slate-300 mb-2">Service *</label>
+                    <select class="w-full px-4 py-3 bg-white/5 border border-white/10 rounded-xl text-white focus:border-[#4FB5B5]">
+                        <option>General Cleaning ($99)</option>
+                        <option>Dental Checkup ($79)</option>
+                        <option>Teeth Whitening ($249)</option>
+                        <option>Tooth Filling ($199)</option>
+                        <option>Implant Consultation ($149)</option>
+                        <option>Emergency Care</option>
+                    </select>
+                </div>
+                <div class="grid md:grid-cols-2 gap-6">
+                    <div>
+                        <label class="block text-sm text-slate-300 mb-2">Preferred Date</label>
+                        <input type="date" class="w-full px-4 py-3 bg-white/5 border border-white/10 rounded-xl text-white focus:border-[#4FB5B5]">
+                    </div>
+                    <div>
+                        <label class="block text-sm text-slate-300 mb-2">Preferred Time</label>
+                        <select class="w-full px-4 py-3 bg-white/5 border border-white/10 rounded-xl text-white focus:border-[#4FB5B5]">
+                            <option>Morning (9AM-12PM)</option>
+                            <option>Afternoon (12PM-4PM)</option>
+                            <option>Evening (4PM-6PM)</option>
+                            <option>Any Time</option>
+                        </select>
+                    </div>
+                </div>
+                <div>
+                    <label class="block text-sm text-slate-300 mb-2">Notes</label>
+                    <textarea rows="3" class="w-full px-4 py-3 bg-white/5 border border-white/10 rounded-xl text-white focus:border-[#4FB5B5]"></textarea>
+                </div>
+                <button type="submit" class="w-full py-4 bg-[#4FB5B5] hover:bg-[#3fa3a3] text-white font-semibold rounded-xl transition glow">
+                    Book Appointment
+                </button>
+            </form>
+        </div>
+    </section>
+
+    <footer class="py-12 border-t border-white/10 bg-[#0f172a] text-center">
+        <p class="text-slate-500">© 2025 California Dental Scheduling System</p>
+    </footer>
+
+    <!-- Chat Widget -->
+    <div class="fixed bottom-6 right-6 z-50">
+        <button onclick="toggleScheduler()" class="cursor-pointer w-16 h-16 rounded-full bg-gradient-to-r from-[#4FB5B5] to-teal-400 flex items-center justify-center shadow-lg hover:scale-110 transition-all">
+            <span class="absolute -top-1 -right-1 w-4 h-4 bg-green-500 rounded-full border-2 border-[#0f172a] animate-pulse"></span>
+            <svg class="w-8 h-8 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 10h.01M12 10h.01M16 10h.01M9 16H5a2 2 0 01-2-2V6a2 2 0 012-2h14a2 2 0 012 2v8a2 2 0 01-2 2h-5l-5 5v-5z"/></svg>
+        </button>
+    </div>
+
+    <script>
+        function openScheduler(service) {
+            alert('AI Scheduler: ' + service + '\n\nThis would open the chat with "' + service + '" pre-selected.\n\nIntegrate with WhatsApp/Telegram for full functionality.');
+        }
+        
+        function toggleScheduler() {
+            alert('AI Scheduler Widget\n\nFeatures:\n• Quick booking buttons\n• Service selection\n• Appointment scheduling\n• SMS/Email confirmations\n\nFull version requires backend integration.');
+        }
+
+        document.getElementById('bookingForm').onsubmit = e => {
+            e.preventDefault();
+            alert('✅ Appointment Request Submitted!\n\nYou will receive SMS confirmation and reminder.');
+        };
+    </script>
+</body>
+</html>
